@@ -1,0 +1,44 @@
+body {
+  background-color: black;
+  font-family: 'Press Start 2P', monospace;
+  color: #00ff66;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  margin-bottom: 40px;
+}
+
+.grid-container {
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  gap: 10px;
+  grid-template-columns: repeat(4, 200px);
+  grid-template-rows: repeat(4, 200px);
+}
+
+.item {
+  border: 3px solid #00ff66;
+  background-color: #111;
+  background-size: cover;
+  background-position: center;
+}
+
+.item1 { grid-column: 2 / 3; grid-row: 1 / 2; background-image: url(fotos/alcaraz-reuters-RaomZp96i4JoKKI4PPVGd8H-1200x840@diario_abc.webp) ;}
+.item2 { grid-column: 3 / 4; grid-row: 1 / 2; background-image: url(fotos/16915662020870.jpg) ;}
+.item3 { grid-column: 1 / 2; grid-row: 2 / 3; background-image: url(fotos/images.jpg) ;}
+.item4 { grid-column: 2 / 3; grid-row: 2 / 3; background-image: url(fotos/16915662020870.jpg) ;}
+.item5 { grid-column: 3 / 4; grid-row: 2 / 3; background-image: url(fotos/images.jpg) ;}
+.item6 { grid-column: 4 / 5; grid-row: 2 / 3; background-image: url(fotos/16915662020870.jpg) ;}
+.item7 { grid-column: 1 / 2; grid-row: 3 / 4; background-image: url(fotos/alcaraz-reuters-RaomZp96i4JoKKI4PPVGd8H-1200x840@diario_abc.webp) ;}
+.item8 { grid-column: 2 / 3; grid-row: 3 / 4; background-image: url(fotos/images.jpg) ;}
+.item9 { grid-column: 3 / 4; grid-row: 3 / 4; background-image: url(fotos/alcaraz-reuters-RaomZp96i4JoKKI4PPVGd8H-1200x840@diario_abc.webp) ;}
+
+@media (max-width: 800px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 150px);
+    grid-template-rows: repeat(5, 150px);
+  }
+}
